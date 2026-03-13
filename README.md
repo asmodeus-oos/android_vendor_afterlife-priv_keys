@@ -1,0 +1,2 @@
+# afterlife-priv
+AfterlifeOS keys
