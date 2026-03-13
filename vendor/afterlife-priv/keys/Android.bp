@@ -1,0 +1,62 @@
+// Generated AfterLifeOS Certificate Overrides
+
+android_app_certificate {
+    name: "bluetooth",
+    certificate: "bluetooth",
+}
+
+android_app_certificate {
+    name: "media",
+    certificate: "media",
+}
+
+android_app_certificate {
+    name: "networkstack",
+    certificate: "networkstack",
+}
+
+android_app_certificate {
+    name: "nfc",
+    certificate: "nfc",
+}
+
+android_app_certificate {
+    name: "otakey",
+    certificate: "otakey",
+}
+
+android_app_certificate {
+    name: "platform",
+    certificate: "platform",
+}
+
+android_app_certificate {
+    name: "releasekey",
+    certificate: "releasekey",
+}
+
+android_app_certificate {
+    name: "sdk_sandbox",
+    certificate: "sdk_sandbox",
+}
+
+android_app_certificate {
+    name: "shared",
+    certificate: "shared",
+}
+
+android_app_certificate {
+    name: "testkey",
+    certificate: "testkey",
+}
+
+android_app_certificate {
+    name: "verifiedboot",
+    certificate: "verifiedboot",
+}
+
+android_app_certificate {
+    name: "verity",
+    certificate: "verity",
+}
+

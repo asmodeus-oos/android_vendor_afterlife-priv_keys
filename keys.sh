@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 # ==========================================================
@@ -225,4 +224,3 @@ echo -e "${GREEN}SUCCESS: All keys generated successfully!${NC}"
 echo -e "Location: ${CYAN}$KEYS_DIR${NC}"
 echo -e "${RED}WARNING: BACKUP YOUR KEYS AND KEEP THEM PRIVATE!${NC}"
 echo -e "${BLUE}==============================================${NC}"
-```
